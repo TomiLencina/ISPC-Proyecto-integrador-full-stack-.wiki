@@ -1,4 +1,6 @@
-# Definimos requerimientos del proyecto:
+# Planning   25 09 2022
+
+## Definimos requerimientos del proyecto:
 
 * Aplicación web para el seguimiento y control de las inversiones bursátiles y de criptomonedas
 * Deberá permitir el registro de usuario e inicio de sesión para acceder a la gestión de la cartera
