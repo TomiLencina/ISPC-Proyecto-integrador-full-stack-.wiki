@@ -1,6 +1,6 @@
-##Planning 07-10-2022
+# Planning 07-10-2022
 
-#Definimos requerimientos del proyecto:
+## Definimos requerimientos del proyecto:
 
 En la reunión se trataron los siguientes temas:
 
