@@ -36,3 +36,8 @@ Reunión sincrónica con Alejandro para combinar las partes de la documentación
 # Hasta 2/10:
  Nos reunimos todo el grupo para dejar organizado el repo, terminar de recolectar todas las tareas correspondientes a este sprint.
 El cierre de este sprint nos deja la enseñanza de que si nos organizamos y ayudamos como equipo, el proyecto avanza mas rápido. Hay muchas cosas las cuales pulir, asique seguiremos trabajando para mejorar nuestra comunicación y motivación. 
+
+
+# Retrospective 05/10:
+Nos reunimos vía Discord para evaluar el trabajo hecho hasta ésta etapa.
+https://ideaboardz.com/for/Sprint%200/4685524
