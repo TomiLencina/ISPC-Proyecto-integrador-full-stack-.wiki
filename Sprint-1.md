@@ -13,7 +13,7 @@ En la reunión se trataron los siguientes temas:
 * Maquetar el proyecto para Mobile y Desktop en Figma, Canva, Balsamiq o alguna plataforma enfocada a eso
 * Planificación de la información como títulos, descripciones, encabezados, textos, etc.
 * Colores posibles para aplicar. Revisión de paginas enfocadas a lo mismo y sus gamas de colores y estructuras.
-* Generación de issues para el sprint. División de tareas del lado de Frontend y Backend
+* Generación de issues p<ara el sprint. División de tareas del lado de Frontend y Backend
 * Diagrama Entidad Relación y Modelado de la Base de Datos
 
 
@@ -29,7 +29,7 @@ En la reunión se trataron los siguientes temas:
 - El grupo de back comenzo a trabajar en el modelado de BD. Se presentaron dudas con respecto a ambos diagramas.
 
 # Daily 13/10
-- Reunion grupal... El grupo de front avanzo significativamente, aun faltan detalles por pulir. El grupo de back soluciono las dudas con respecto a los diagramas y avanza para concretar el modelado de clases (abstracción y modularización)
+- Reunión grupal... El grupo de front avanzo significativamente, aun faltan detalles por pulir. El grupo de back soluciono las dudas con respecto a los diagramas y avanza para concretar el modelado de clases (abstracción y modularización)
 
 # Daily 16/10
 - El grupo se unió con el fin de organizar el trabajo en base a los requerimientos del sprint 1... A todos los integrantes nos gustaría poder tener mas ejemplos de las tareas a desarrollar, para así tener una base teórica y en post de esta despejar posibles dudas que surgen en el desarrollo
