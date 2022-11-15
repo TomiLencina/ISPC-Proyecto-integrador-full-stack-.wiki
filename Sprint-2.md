@@ -33,3 +33,6 @@
 # Retrospective
 El ultimo sprint fue en el que mejor se desenvolvió el grupo.
  Todos los compañeros llegaron a presentar en tiempo y forma los objetivos planteados, la comunicación fue fluida, si bien la plataforma controlling tiene muchas cosas a mejorar aún, el equipo esta encaminado y comprometido a dejarla 100% funcional.
+
+
+#Video proyecto Final:    https://youtu.be/qHQ5TplIDcA
