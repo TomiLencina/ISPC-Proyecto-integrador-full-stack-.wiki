@@ -3,10 +3,9 @@
 ## Definimos los requerimientos del proyecto
 
 ### Fronted:
-*
-*
-*
-*
+* Validación de los formularios con js
+* Correcta redireccion de links y botones
+* Corrección responsive
 ### Backend:
 * Lograr la conexión con la BD
 * Realizar un CRUD de los requerimientos de usuarios
