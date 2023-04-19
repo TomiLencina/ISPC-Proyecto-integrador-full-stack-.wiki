@@ -2,8 +2,8 @@
 
 ## Definimos requerimientos del proyecto:
 
-*Se hizo el sprint 0 como milestone.
-*Se agregó a la carpeta Maqueta lo hecho el año pasado.
+* Se hizo el sprint 0 como milestone.
+* Se agregó a la carpeta Maqueta lo hecho el año pasado.
 
 
 
