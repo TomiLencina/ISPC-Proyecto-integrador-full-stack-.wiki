@@ -15,7 +15,7 @@ En la reunión se trataron los siguientes temas:
 # CEREMONIAS
 
 # Daily 28/04
--División de tareas, tanto para front como para las tareas de back. En la reunión pudimos estar todos y se llevo a cabo mediante discord.
+- División de tareas, tanto para front como para las tareas de back. En la reunión pudimos estar todos y se llevo a cabo mediante discord.
 
 # Daily 01/05 
 - Empezamos a realizar las tareas de front-end que cada uno debía hacer con fecha máxima a 04 de Mayo. 
