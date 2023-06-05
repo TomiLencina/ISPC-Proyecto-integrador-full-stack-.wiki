@@ -21,10 +21,9 @@
 
 ## Daily 01/05:
 - El equipo comenzó con la realización de las tareas propuestas. 
-- Pocos integrantes pudieron aportar al sprint por diferentes motivos.
 
 ## Daily 03/05:
-- Faltan varias tareas, debido los problemas personales del grupo y la complejidad del sprint. 
+- Faltan varias tareas, debido a problemas personales de algunos integrantes del grupo y la complejidad del sprint. 
 - Los formularios reactivos de Login y Registro quedaron terminados.
 
 ## Daily 04/05:
